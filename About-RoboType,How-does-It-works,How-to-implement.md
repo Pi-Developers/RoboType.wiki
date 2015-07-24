@@ -35,4 +35,6 @@ classname : the activity where you will display this text (i.e. com.package.clas
 # Developers
 
 Mohamed Rashad https://github.com/MohammedRashad
+
+
 Sahid S Almas https://github.com/AndroidFire
